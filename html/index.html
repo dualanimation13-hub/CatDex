@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CatGo - Catch 'em all!</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1>CatGo</h1>
+        <p>Gotta catch all the cats!</p>
+    </header>
+
+    <main>
+        <section class="camera-section">
+            <div class="camera-placeholder" id="camera-view">
+                <span id="camera-text">📷 Camera View</span>
+                <img id="camera-preview" src="" alt="Camera preview">
+            </div>
+
+            <button class="btn" id="photo-btn">Take Photo!</button>
+            <div class="loading-indicator" id="loading-indicator">
+                Analyzing photo with AI...
+            </div>
+        </section>
+
+        <section class="collection-section">
+            <h2 class="section-title">My CatDex</h2>
+
+            <div class="cards-container" id="cards-container">
+                <!-- Cards will be injected here by JS -->
+            </div>
+
+            <div class="empty-state" id="empty-state">
+                <p>You haven't caught any cats yet.</p>
+                <p>Go outside and take some photos!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>
